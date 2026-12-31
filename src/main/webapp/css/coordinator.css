@@ -1,0 +1,192 @@
+/* ===== Coordinator pages (coordinator.css) ===== */
+.cr-toolbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.cr-toolbar input[type="text"] {
+  flex: 1;
+  min-width: 220px;
+  width: auto;
+}
+.cr-toolbar select {
+  width: auto;
+}
+.cr-toolbar .mr-btn {
+  padding: 9px 16px;
+}
+.cr-count {
+  color: #6b7280;
+  font-size: 0.9em;
+  margin: 0 0 10px;
+}
+
+.cr-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.cr-table th {
+  text-align: left;
+  font-size: 0.8em;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #6b7280;
+  padding: 10px 12px;
+  border-bottom: 2px solid #e6e9f0;
+  background: #fafbfd;
+}
+.cr-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eef0f4;
+  vertical-align: middle;
+}
+.cr-table tr:hover td {
+  background: #f8faff;
+}
+.cr-name {
+  font-weight: 700;
+  color: #1f2a44;
+}
+.cr-sub {
+  color: #6b7280;
+  font-size: 0.85em;
+}
+.cr-skills {
+  color: #4b5563;
+  font-size: 0.88em;
+}
+
+.cr-score {
+  display: inline-block;
+  min-width: 54px;
+  text-align: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.9em;
+}
+.cr-score.excellent {
+  background: #e3f6ea;
+  color: #1e7b34;
+}
+.cr-score.good {
+  background: #e8eefc;
+  color: #1e3a8a;
+}
+.cr-score.fair {
+  background: #fff4d6;
+  color: #8a5a00;
+}
+.cr-score.low {
+  background: #fdecea;
+  color: #b3261e;
+}
+.cr-score.none {
+  background: #f2f3f6;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.cr-empty {
+  text-align: center;
+  padding: 40px 20px;
+  color: #6b7280;
+}
+.cr-empty .big {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+.cr-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 14px;
+}
+.cr-info div span {
+  display: block;
+  font-size: 0.8em;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+.cr-info div b {
+  color: #1f2a44;
+}
+.cr-readonly {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #f2f3f6;
+  color: #4b5563;
+  font-size: 0.82em;
+  font-weight: 600;
+}
+
+@media (max-width: 800px) {
+  .cr-table thead {
+    display: none;
+  }
+  .cr-table tr {
+    display: block;
+    border-bottom: 1px solid #eef0f4;
+    padding: 8px 0;
+  }
+  .cr-table td {
+    display: block;
+    border: none;
+    padding: 4px 12px;
+  }
+}
+/* ===== Coordinator forms and actions (add to the end of coordinator.css) ===== */
+.cr-actions {
+  white-space: nowrap;
+}
+.cr-actions form {
+  display: inline;
+  margin: 0;
+}
+.cr-actions .mr-btn {
+  padding: 6px 12px;
+  font-size: 0.9em;
+  margin-left: 4px;
+}
+.mr-btn[disabled] {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+.cr-form {
+  max-width: 720px;
+}
+.cr-form label {
+  font-weight: 600;
+  color: #1f2a44;
+}
+.cr-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+@media (max-width: 700px) {
+  .cr-row {
+    grid-template-columns: 1fr;
+  }
+}
+/* ===== Vacancies (add to the end of coordinator.css) ===== */
+.cr-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 6px;
+  align-items: center;
+}
+.cr-tags .mr-chip {
+  padding: 2px 8px;
+  font-size: 0.78em;
+}
+.cr-form textarea {
+  font: inherit;
+}
